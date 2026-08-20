@@ -1,0 +1,6 @@
+{
+  "name": "Hazel POS - Enterprise POS & Inventory Suite",
+  "description": "Enterprise all-in-one POS suite with multi-UOM conversion, variant pricing, batch & expiry tracking, stock damage audits, shift management, and customer credit ledger.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
